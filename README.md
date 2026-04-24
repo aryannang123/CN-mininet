@@ -92,16 +92,16 @@ h1 ping -c 3 h4
 
 ### 🔹 Ping Commands
 
-![alt text](screenshots/image (1).png)
+![alt text](screenshots/image(1).png)
 ![alt text](screenshots/image(4).png)
-![alt text](screenshots/image (5).png)
+![alt text](screenshots/image(5).png)
 
 ---
 
 ### 🔹 Path Outputs
 
-![alt text](screenshots/image (2).png)
-![alt text](screenshots/image (3).png)
+![alt text](screenshots/image(2).png)
+![alt text](screenshots/image(3).png)
 
 ---
 
